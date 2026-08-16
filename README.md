@@ -1,12 +1,9 @@
-# Mercadoco Application
-Mercadoco is a fullstack Android application that acts as an ecosystem for Colombian users: it stores electronic invoices, compares product prices across grocery stores, and allows expenses to be shared with family and friends.
-
 <div align="center">
 
   <img src="assets/app-icon.png" alt="App Name Logo" width="120"/>
 
-  # PriceScout
-  ### Real-time competitor price tracking for convenience stores
+  # Mercadoco Application
+  ### Mercadoco is a fullstack Android application that acts as an ecosystem for Colombian users: it stores electronic invoices, compares product prices across grocery stores, and allows expenses to be shared with family and friends.
 
   [![Google Play](https://img.shields.io/badge/Google_Play-Download-brightgreen?logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=your.app.id)
   ![Python](https://img.shields.io/badge/Python-Flask-3776AB?logo=python&logoColor=white)
